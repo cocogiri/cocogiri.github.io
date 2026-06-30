@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remote Privacy Policy — Cocogiri</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="brand">Cocogiri</a>
+      <nav>
+        <a href="/host/">Host</a>
+        <a href="/remote/">Remote</a>
+        <a href="/host/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1>Privacy Policy for Cocogiri Remote</h1>
+      <p>Effective date: 2026-06-28</p>
+
+      <h2>1. What Cocogiri Remote does</h2>
+      <p>Cocogiri Remote lets you send commands from your iPhone or Apple Watch to a Mac you own. Commands can travel over your local network or, when you are away, through Apple's CloudKit service using your personal iCloud account.</p>
+
+      <h2>2. Data we collect</h2>
+      <p>Cocogiri Remote does not send command content, output, or device identities to Cocogiri servers.</p>
+      <p>Data processed by the app includes:</p>
+      <ul>
+        <li><strong>Command payloads and output snapshots</strong>: stored in your private iCloud CloudKit database while a command is in flight, and removed according to the command's expiration policy.</li>
+        <li><strong>Device identity keys</strong>: a public/private key pair is generated on each device to authenticate pairing. Private keys stay in the device keychain.</li>
+        <li><strong>Local app state</strong>: pairing records, session list, and settings are stored locally on each device.</li>
+      </ul>
+
+      <h2>3. Services we rely on</h2>
+      <ul>
+        <li><strong>Apple CloudKit</strong>: used only to relay encrypted/signed commands between your devices when they are not on the same network. Apple is the data processor for CloudKit data.</li>
+        <li><strong>Apple Push Notification service</strong>: not used in this beta. Notifications are scheduled locally on your device.</li>
+      </ul>
+
+      <h2>4. Data sharing</h2>
+      <p>We do not sell, rent, or share your data with third parties.</p>
+
+      <h2>5. Your choices</h2>
+      <ul>
+        <li>You can remove a trusted device at any time in the app.</li>
+        <li>You can delete the app to remove local data.</li>
+        <li>You can manage or delete iCloud data from iOS Settings &gt; [Your Name] &gt; iCloud &gt; Manage Account Storage.</li>
+      </ul>
+
+      <h2>6. Contact</h2>
+      <p>For privacy questions, contact <a href="mailto:privacy@cocogiri.example.com">privacy@cocogiri.example.com</a>.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="links">
+        <a href="/host/support">Host Support</a>
+        <a href="/remote/support">Remote Support</a>
+        <a href="/host/privacy">Host Privacy</a>
+        <a href="/remote/privacy">Remote Privacy</a>
+        <a href="/host/terms">Host Terms</a>
+        <a href="/remote/terms">Remote Terms</a>
+      </div>
+      <div class="copyright">© 2026 Cocogiri. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

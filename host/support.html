@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Host Support — Cocogiri</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="brand">Cocogiri</a>
+      <nav>
+        <a href="/host/">Host</a>
+        <a href="/remote/">Remote</a>
+        <a href="/host/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1>Cocogiri Host — Support</h1>
+      <p>Answers to common questions about installing, configuring, and troubleshooting the Cocogiri Host macOS app.</p>
+
+      <h2>Getting Started</h2>
+      <p><strong>How do I install Cocogiri Host?</strong></p>
+      <p>Download Cocogiri Host from the Mac App Store. Launch the app and follow the first-run prompts to grant the permissions it needs to manage terminal sessions.</p>
+
+      <p><strong>How do I create my first session?</strong></p>
+      <p>Open Cocogiri Host and click the <code>New Session</code> button. Enter a title, choose a working directory, and the session appears in your session list. Click it to open the terminal view.</p>
+
+      <p><strong>How do I run a command?</strong></p>
+      <p>With a session open, type your command into the input field and press <code>Return</code>. Output streams into the terminal view. You can queue multiple commands in the same session.</p>
+
+      <h2>Voice Input</h2>
+      <p><strong>How do I enable push-to-talk?</strong></p>
+      <p>Open <code>Settings &gt; Voice</code> and toggle <strong>Push-to-Talk</strong> on. You will be asked to grant microphone and speech recognition permissions.</p>
+
+      <p><strong>How does the global hotkey work?</strong></p>
+      <p>When enabled, the global hotkey (<code>Command+Shift+Space</code>) activates push-to-talk from anywhere on your Mac. This requires Input Monitoring permission, which is opt-in.</p>
+
+      <p><strong>What about microphone permissions?</strong></p>
+      <p>macOS will prompt you for microphone access the first time you use voice input. You can manage this later in <code>System Settings &gt; Privacy &amp; Security &gt; Microphone</code>.</p>
+
+      <h2>Remote Pairing</h2>
+      <p><strong>How do I pair with my iPhone?</strong></p>
+      <p>Open <code>Settings &gt; Remote</code> in Cocogiri Host and select <strong>Pair a Device</strong>. A pairing code appears. Open Cocogiri Remote on your iPhone, scan or enter the code, and confirm on both devices.</p>
+
+      <p><strong>Do I need to set up CloudKit?</strong></p>
+      <p>CloudKit is used automatically through your iCloud account when remote control is enabled. No separate setup is required beyond signing in to iCloud on your Mac.</p>
+
+      <p><strong>What happens when I'm away from home?</strong></p>
+      <p>When your iPhone and Mac are not on the same local network, command envelopes are relayed through your private iCloud CloudKit database so commands still reach your Mac.</p>
+
+      <h2>Troubleshooting</h2>
+      <p><strong>My session won't resume.</strong></p>
+      <p>Quit and reopen Cocogiri Host. If the session still won't resume, check that the working directory still exists and that the app has access to it. Restarting the Mac resolves most lingering state issues.</p>
+
+      <p><strong>The global hotkey isn't working.</strong></p>
+      <p>Confirm Input Monitoring permission is granted under <code>System Settings &gt; Privacy &amp; Security &gt; Input Monitoring</code>. If another app is using the same hotkey, reassign it in <code>Settings &gt; Voice</code>.</p>
+
+      <p><strong>Microphone access was denied.</strong></p>
+      <p>Go to <code>System Settings &gt; Privacy &amp; Security &gt; Microphone</code> and re-enable Cocogiri Host. If you previously declined, you may need to toggle the permission off and back on.</p>
+
+      <h2>Contact</h2>
+      <p>Still need help? Email us at <a href="mailto:support@cocogiri.example.com">support@cocogiri.example.com</a> and we'll get back to you.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="links">
+        <a href="/host/support">Host Support</a>
+        <a href="/remote/support">Remote Support</a>
+        <a href="/host/privacy">Host Privacy</a>
+        <a href="/remote/privacy">Remote Privacy</a>
+        <a href="/host/terms">Host Terms</a>
+        <a href="/remote/terms">Remote Terms</a>
+      </div>
+      <div class="copyright">© 2026 Cocogiri. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

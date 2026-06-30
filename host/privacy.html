@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Host Privacy Policy — Cocogiri</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="brand">Cocogiri</a>
+      <nav>
+        <a href="/host/">Host</a>
+        <a href="/remote/">Remote</a>
+        <a href="/host/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1>Privacy Policy for Cocogiri Host (macOS)</h1>
+      <p>Effective date: 2026-06-30</p>
+
+      <h2>1. What Cocogiri Host does</h2>
+      <p>Cocogiri Host runs on your Mac and manages terminal sessions, executes commands, and optionally accepts remote commands from Cocogiri Remote on your iPhone or Apple Watch. The app is designed so that your data stays on your Mac and in your personal iCloud account.</p>
+
+      <h2>2. Data we collect</h2>
+      <p>Cocogiri Host does not send command content, terminal output, session data, or device identities to Cocogiri servers. The developer does not operate any servers that receive your data.</p>
+      <p>Data processed by the app includes:</p>
+      <ul>
+        <li><strong>Command payloads and terminal output</strong>: stored locally on your Mac. When you enable remote control and are away from home, command envelopes may transit your private iCloud CloudKit database to reach your Mac.</li>
+        <li><strong>Session metadata</strong>: titles, status, and last-seen timestamps are stored locally on your Mac.</li>
+        <li><strong>Device identity keys</strong>: a public/private key pair is generated on your Mac to authenticate pairing with your iPhone. The private key stays in your Mac's keychain.</li>
+        <li><strong>Voice audio</strong> (optional): if you enable push-to-talk, microphone audio is processed on-device using Apple's <code>SFSpeechRecognizer</code> with on-device recognition enabled where supported. Audio is not recorded, stored, or transmitted.</li>
+        <li><strong>App settings and audit history</strong>: stored locally in your Mac's Application Support and UserDefaults.</li>
+      </ul>
+
+      <h2>3. Permissions the app requests</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>macOS TCC service</th>
+            <th>Why it is needed</th>
+            <th>Required?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Input Monitoring</td>
+            <td><code>kTCCServiceListenEvent</code></td>
+            <td>Optional global push-to-talk hotkey (Command+Shift+Space)</td>
+            <td>No — opt-in; app works without it</td>
+          </tr>
+          <tr>
+            <td>Microphone</td>
+            <td><code>kTCCServiceMicrophone</code></td>
+            <td>Voice command entry via push-to-talk</td>
+            <td>No — opt-in</td>
+          </tr>
+          <tr>
+            <td>Speech Recognition</td>
+            <td><code>kTCCServiceSpeechRecognition</code></td>
+            <td>On-device transcription of voice commands</td>
+            <td>No — opt-in</td>
+          </tr>
+          <tr>
+            <td>Network (client)</td>
+            <td>App Sandbox network entitlement</td>
+            <td>Local-network communication with iPhone; CloudKit access</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>File access (user-selected)</td>
+            <td><code>kTCCServiceSystemPolicyDesktopFolder</code> etc.</td>
+            <td>Reading and writing files you explicitly select</td>
+            <td>Only when you grant access</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>4. Services we rely on</h2>
+      <ul>
+        <li><strong>Apple CloudKit</strong>: used only when remote control is enabled. Command envelopes are relayed between your devices through your private iCloud database. Apple is the data processor for CloudKit data.</li>
+        <li><strong>Apple Speech Recognition (<code>SFSpeechRecognizer</code>)</strong>: used only when voice input is enabled. Recognition is set to on-device mode where supported. No audio is sent to Apple's servers when on-device recognition is available.</li>
+      </ul>
+
+      <h2>5. Data sharing</h2>
+      <p>We do not sell, rent, or share your data with third parties. No analytics, advertising, or tracking SDKs are included in the app.</p>
+
+      <h2>6. Data retention</h2>
+      <ul>
+        <li>Local session data and audit history persist until you delete the app or clear data within the app.</li>
+        <li>CloudKit command envelopes are removed according to the command expiration policy built into the app.</li>
+        <li>Pairing records persist until you remove a trusted device in the app.</li>
+      </ul>
+
+      <h2>7. Your choices</h2>
+      <ul>
+        <li>You can disable the global hotkey, microphone, and speech recognition at any time in app Settings or System Settings &gt; Privacy &amp; Security.</li>
+        <li>You can remove a paired device at any time in the app.</li>
+        <li>You can delete the app to remove local data.</li>
+        <li>You can manage or delete iCloud data from System Settings &gt; Apple ID &gt; iCloud &gt; Manage Account Storage.</li>
+      </ul>
+
+      <h2>8. Children's privacy</h2>
+      <p>Cocogiri Host is rated 4+ and does not knowingly collect any data from children.</p>
+
+      <h2>9. Contact</h2>
+      <p>For privacy questions, contact <a href="mailto:privacy@cocogiri.example.com">privacy@cocogiri.example.com</a>.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="links">
+        <a href="/host/support">Host Support</a>
+        <a href="/remote/support">Remote Support</a>
+        <a href="/host/privacy">Host Privacy</a>
+        <a href="/remote/privacy">Remote Privacy</a>
+        <a href="/host/terms">Host Terms</a>
+        <a href="/remote/terms">Remote Terms</a>
+      </div>
+      <div class="copyright">© 2026 Cocogiri. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remote Support — Cocogiri</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="brand">Cocogiri</a>
+      <nav>
+        <a href="/host/">Host</a>
+        <a href="/remote/">Remote</a>
+        <a href="/host/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1>Cocogiri Remote — Support</h1>
+      <p>Answers to common questions about installing, pairing, and troubleshooting the Cocogiri Remote iOS app.</p>
+
+      <h2>Getting Started</h2>
+      <p><strong>How do I install Cocogiri Remote?</strong></p>
+      <p>Download Cocogiri Remote from the App Store or TestFlight on your iPhone. Launch the app and follow the first-run prompts.</p>
+
+      <p><strong>How do I pair with my Mac?</strong></p>
+      <p>On your Mac, open Cocogiri Host and go to <code>Settings &gt; Remote &gt; Pair a Device</code>. A pairing code appears. Open Cocogiri Remote on your iPhone, enter the code, and confirm pairing on both devices.</p>
+
+      <p><strong>How do I send my first command?</strong></p>
+      <p>Once paired, select your Mac from the device list, choose a session, type your command, and tap <strong>Send</strong>. The command runs on your Mac and output streams back to your iPhone.</p>
+
+      <h2>Sending Commands</h2>
+      <p><strong>Local Wi-Fi vs CloudKit — what's the difference?</strong></p>
+      <p>When your iPhone and Mac are on the same local network, commands travel directly over Wi-Fi for the fastest response. When they are on different networks, commands are relayed through your private iCloud CloudKit database so they still reach your Mac.</p>
+
+      <p><strong>Which one should I use?</strong></p>
+      <p>Cocogiri Remote chooses automatically based on connectivity. You don't need to switch anything manually — the app prefers local Wi-Fi when available.</p>
+
+      <h2>Approvals</h2>
+      <p><strong>How do risk tiers work?</strong></p>
+      <p>Each command is assigned a risk tier based on its potential impact. Low-risk commands run immediately. Higher-risk commands require explicit approval before they execute on your Mac.</p>
+
+      <p><strong>Can I approve from my Apple Watch?</strong></p>
+      <p>Yes. When a command requires approval, it appears on your paired Apple Watch. Tap to approve or dismiss directly from your wrist.</p>
+
+      <p><strong>Does it support Face ID?</strong></p>
+      <p>Yes. Sensitive approvals use Face ID to confirm your identity before the command is sent, adding an extra layer of protection.</p>
+
+      <h2>Notifications</h2>
+      <p><strong>How do notifications work?</strong></p>
+      <p>Notifications are scheduled locally on your device to alert you when a command completes or requires approval. They do not rely on remote push servers.</p>
+
+      <p><strong>Not getting notifications?</strong></p>
+      <p>Go to <code>Settings &gt; Notifications &gt; Cocogiri Remote</code> on your iPhone and make sure notifications are allowed, including Lock Screen and banners. Also confirm Focus mode isn't blocking them.</p>
+
+      <h2>Troubleshooting</h2>
+      <p><strong>Can't find my Mac.</strong></p>
+      <p>Make sure both devices are signed in to the same iCloud account and that Cocogiri Host is running on your Mac. If you're on different networks, confirm CloudKit is enabled under <code>Settings &gt; [Your Name] &gt; iCloud</code>.</p>
+
+      <p><strong>CloudKit sync is slow.</strong></p>
+      <p>iCloud replication can take a few seconds depending on network conditions. If it's consistently slow, check your internet connection and make sure both devices are online. Restarting iCloud sync usually helps.</p>
+
+      <p><strong>Apple Watch isn't showing approvals.</strong></p>
+      <p>Confirm your Apple Watch is paired and unlocked, and that Cocogiri Remote is installed on the watch via the Watch app. If it's installed but not updating, open the app on the watch to force a refresh.</p>
+
+      <h2>Contact</h2>
+      <p>Still need help? Email us at <a href="mailto:support@cocogiri.example.com">support@cocogiri.example.com</a> and we'll get back to you.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="links">
+        <a href="/host/support">Host Support</a>
+        <a href="/remote/support">Remote Support</a>
+        <a href="/host/privacy">Host Privacy</a>
+        <a href="/remote/privacy">Remote Privacy</a>
+        <a href="/host/terms">Host Terms</a>
+        <a href="/remote/terms">Remote Terms</a>
+      </div>
+      <div class="copyright">© 2026 Cocogiri. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
